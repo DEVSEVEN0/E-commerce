@@ -1,0 +1,632 @@
+html {
+    scroll-behavior: smooth;
+}
+ .first {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 16px 40px;
+  background: #fff;
+  position: sticky;
+  top: 0;
+  z-index: 999;
+  border-bottom: 1px solid #f0f0f0;
+  animation: fadeUp 0.6s ease forwards;
+}
+
+.hero {
+    display: flex;
+    align-items: center;
+    margin: 0;
+    padding: 0;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.3);
+}
+
+.resoniq {
+  font-size: 16px;
+  font-weight: 800;
+  letter-spacing: 2px;
+  color: #111;
+  margin: 0;
+}
+
+.nav-links {
+  display: flex;
+  justify-content: space-around;
+  gap: 32px;
+  list-style: none;
+  margin: 0;
+  margin-left: 20px;
+  padding: 0;
+}
+
+.nav-links li {
+  font-size: 14px;
+  padding: 0;
+  margin-left: 40%;
+  color: #444;
+  cursor: pointer;
+  transition: color 0.2s ease;
+}
+
+.nav-links li:hover {
+  transition: 0.2s;
+  scale: 1.1;
+}
+
+.icon {
+  font-size: 18px;
+  margin-left: 50%;
+  color: #000000;
+  cursor: pointer;
+}
+
+.first-btn {
+  background: #2f52e0;
+  margin-left: 10px;
+  width: 10rem;
+  color: #fff;
+  border: none;
+  padding: 10px 20px;
+  border-radius: 6px;
+  font-size: 14px;
+  font-weight: 600;
+  cursor: pointer;
+  background-size: 200% auto;
+  transition: background-position 0.4s ease, scale 0.2s ease;
+}
+
+.first-btn:hover {
+  background: linear-gradient(rgb(1, 5, 33), blue);
+  background-image: linear-gradient(90deg, #2f52e0, #1a8cff, #2f52e0);
+  background-size: 200% auto;
+  animation: shine 1s linear infinite;
+  scale: 1.05;
+}
+.second {
+    background-image: url(./asset/girl.jpeg);
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+    height: 30rem;
+    border-radius: 20px;
+    animation: fadeUp 0.8s ease 0.2s forwards;
+    opacity: 0;
+}
+h1 {
+    color: white;
+    padding-top: 10%;
+    padding-left: 20px;
+    font-weight: bolder;
+    font-size: xx-large;
+}
+.text {
+    color: white;
+    padding-left: 20px;
+    font-weight: bold;
+}
+.btn-primary {
+    margin: 20px;
+    width: 8em;
+    height: 40px;
+    border-radius: 10px;
+    border: none;
+    background-color: #2f52e0;
+    color: white;
+    background-size: 200% auto;
+    transition: background-position 0.4s ease, scale 0.2s ease;
+}
+.btn-secondary {
+    width: 8em;
+    height: 40px;
+    border-radius: 10px;
+    border: 1px solid white;
+    background-color: transparent;
+    color: white;
+}
+.btn-primary:hover {
+    background: linear-gradient(rgb(3, 3, 26), rgba(0, 0, 0, 0.824));
+    background-image: linear-gradient(90deg, #2f52e0, #1a8cff, #2f52e0);
+    background-size: 200% auto;
+    animation: shine 1s linear infinite;
+    scale: 1.05;
+}
+.btn-secondary:hover {
+    background: rgba(255, 255, 255, 0.1);
+    backdrop-filter: blur(10px);
+    border: 1px solid rgba(255, 255, 255, 0.2);
+    color: white;
+    border-radius: 10px;
+    transition: 0.2s;
+    scale: 1.1;
+}
+.third {
+    animation: fadeUp 0.8s ease 0.3s forwards;
+    opacity: 0;
+}
+.section-header {
+    display: flex;
+    align-items: center;
+}
+.second-btn {
+    margin-left: 80%;
+    width: 15em;
+    height: 2rem;
+    border-radius: 5px;
+    border: none;
+    background-color: #2f52e0;
+    color: white;
+    background-size: 200% auto;
+  transition: background-position 0.4s ease, scale 0.2s ease;
+}
+.second-btn:hover {
+  background: linear-gradient(rgb(1, 5, 33), blue);
+  background-image: linear-gradient(90deg, #2f52e0, #1a8cff, #2f52e0);
+  background-size: 200% auto;
+  animation: shine 1s linear infinite;
+  scale: 1.05;
+}
+
+.feature-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 16px;
+  margin-top: 20px;
+}
+
+.feature-card {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 0;
+  border-radius: 12px;
+  overflow: hidden;
+  box-shadow: 0px 4px 12px rgba(0,0,0,0.08);
+  background: #f7f7f7;
+  padding-bottom: 16px;
+  animation: cardPop 0.6s ease forwards;
+  animation-timeline: view();
+  animation-range: entry 0% entry 30%;
+  opacity: 0;
+}
+
+.feature-card img {
+  width: 100%;
+  height: 400px;
+  object-fit: cover;
+  object-position: center;
+  border-radius: 0;
+}
+
+.feature-card h6 {
+  font-size: 12px;
+  color: #888;
+  font-weight: 400;
+  text-align: left;
+  margin: 12px 16px 4px 16px;
+  text-transform: capitalize;
+}
+
+.feature-card h4 {
+  font-size: 16px;
+  font-weight: 700;
+  color: #111;
+  text-align: left;
+  margin: 0 16px 4px 16px;
+}
+
+.feature-card p {
+  font-size: 14px;
+  color: #2f52e0;
+  font-weight: 600;
+  text-align: left;
+  margin: 0 16px;
+}
+
+.feature-card:hover {
+  transition: 0.3s;
+  scale: 1.02;
+  box-shadow: 0px 8px 20px rgba(0,0,0,0.12);
+}
+
+.category-arrows i:hover {
+  color: white;
+}
+.fourth {
+    animation: fadeUp 0.8s ease 0.4s forwards;
+    opacity: 0;
+}
+.section-header2 {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 20px;
+}
+
+.category-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 16px;
+}
+
+.category-card {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  background: #f7f7f7;
+  border-radius: 12px;
+  overflow: hidden;
+  padding: 20px 20px 0 20px;
+  box-shadow: 0px 4px 12px rgba(0,0,0,0.08);
+  animation: cardPop 0.6s ease forwards;
+  animation-timeline: view();
+  animation-range: entry 0% entry 30%;
+  opacity: 0;
+}
+
+.category-card h4 {
+  font-size: 18px;
+  font-weight: 700;
+  color: #111;
+  margin: 0 0 8px 0;
+}
+
+.category-card h6 {
+  font-size: 13px;
+  font-weight: 400;
+  color: #666;
+  margin: 0 0 12px 0;
+  line-height: 1.6;
+}
+
+.category-card a {
+  font-size: 13px;
+  color: #2f52e0;
+  font-weight: 600;
+  text-decoration: none;
+  margin-bottom: 16px;
+  display: flex;
+  align-items: center;
+  gap: 4px;
+}
+
+.category-card a::after {
+  content: '›';
+  font-size: 16px;
+}
+
+.category-card a:hover {
+  text-decoration: underline;
+}
+
+.category-card img {
+  width: 100%;
+  height: 400px;
+  object-fit: cover;
+  object-position: center;
+  border-radius: 8px;
+  margin-top: auto;
+}
+
+.category-card:hover {
+  transition: 0.3s;
+  scale: 1.02;
+  box-shadow: 0px 8px 20px rgba(0,0,0,0.12);
+}
+.fifth {
+  background: #f7f7f7;
+  border-radius: 20px;
+  margin: 40px;
+  padding: 50px 40px;
+  text-align: center;
+  animation: fadeUp 0.8s ease 0.5s forwards;
+  opacity: 0;
+}
+
+.fifth h3 {
+  font-size: 28px;
+  font-weight: 800;
+  color: #111;
+  margin-bottom: 40px;
+  line-height: 1.4;
+}
+
+.delivery {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 24px;
+  margin-bottom: 30px;
+}
+
+.free, .self, .warranty {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 10px;
+  padding: 10px;
+}
+
+.free i, .self i, .warranty i {
+  font-size: 28px;
+  color: #111;
+  background: #fff;
+  padding: 16px;
+  border-radius: 50%;
+  box-shadow: 0px 4px 10px rgba(0,0,0,0.08);
+  animation: pulse 0.4s ease;
+  color: #2f52e0;
+}
+
+.free h4, .self h4, .warranty h4 {
+  font-size: 16px;
+  font-weight: 700;
+  color: #111;
+  margin: 0;
+}
+
+.free p, .self p, .warranty p {
+  font-size: 13px;
+  color: #666;
+  line-height: 1.6;
+  margin: 0;
+}
+
+.third-btn {
+  grid-column: 1 / -1;
+  justify-self: center;
+  width: 10rem;
+  height: 42px;
+  border-radius: 8px;
+  border: none;
+  background-color: #2f52e0;
+  color: white;
+  font-size: 14px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: 0.2s;
+  background-size: 200% auto;
+  transition: background-position 0.4s ease, scale 0.2s ease;
+}
+
+.third-btn:hover {
+  background: linear-gradient(rgb(1, 5, 33), blue);
+  background-image: linear-gradient(90deg, #2f52e0, #1a8cff, #2f52e0);
+  background-size: 200% auto;
+  animation: shine 1s linear infinite;
+  scale: 1.05;
+}
+
+@media (max-width: 1024px) {
+
+  .first {
+    padding: 16px 24px;
+  }
+
+  .nav-links {
+    gap: 20px;
+  }
+
+  .nav-links li {
+    margin-left: 0;
+  }
+
+  .icon {
+    margin-left: 10%;
+  }
+
+  .second {
+    height: 24rem;
+  }
+
+  h1 {
+    font-size: x-large;
+    padding-top: 8%;
+  }
+
+  .feature-grid,
+  .category-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .delivery {
+    grid-template-columns: repeat(3, 1fr);
+  }
+
+  .second-btn {
+    margin-left: 40%;
+  }
+}
+
+@media (max-width: 768px) {
+  .first {
+    flex-wrap: wrap;
+    gap: 12px;
+    padding: 16px 20px;
+  }
+
+  .hero {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 12px;
+    width: 100%;
+  }
+
+  .nav-links {
+    flex-wrap: wrap;
+    gap: 12px;
+    margin-left: 0;
+    justify-content: flex-start;
+  }
+
+  .nav-links li {
+    margin-left: 0;
+    font-size: 13px;
+  }
+
+  .icon {
+    margin-left: 0;
+  }
+
+  .first-btn {
+    width: auto;
+    padding: 10px 16px;
+  }
+
+  .second {
+    height: auto;
+    min-height: 22rem;
+    padding-bottom: 30px;
+    border-radius: 12px;
+  }
+
+  h1 {
+    font-size: large;
+    padding-top: 10%;
+  }
+
+  .text {
+    font-size: 13px;
+    padding-left: 16px;
+    padding-right: 16px;
+  }
+
+  .text br {
+    display: none;
+  }
+
+  .btn-primary,
+  .btn-secondary {
+    width: 7em;
+    height: 36px;
+    font-size: 13px;
+  }
+
+  .third {
+    padding: 24px 16px;
+  }
+
+  .section-header {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 12px;
+  }
+
+  .second-btn {
+    margin-left: 0;
+    width: 100%;
+  }
+
+  .feature-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .feature-card img {
+    height: 220px;
+  }
+
+  .fourth {
+    padding: 24px 16px;
+  }
+
+  .section-header2 {
+    flex-direction: row;
+    align-items: center;
+  }
+
+  .category-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .category-card img {
+    height: 200px;
+  }
+
+  .fifth {
+    margin: 20px 16px;
+    padding: 40px 20px;
+  }
+
+  .fifth h3 {
+    font-size: 22px;
+  }
+
+  .delivery {
+    grid-template-columns: 1fr;
+    gap: 30px;
+  }
+
+  .third-btn {
+    grid-column: 1 / -1;
+    width: 100%;
+  }
+}
+
+@media (max-width: 480px) {
+
+  .resoniq {
+    font-size: 14px;
+  }
+
+  h1 {
+    font-size: medium;
+    padding-top: 12%;
+  }
+
+  .text {
+    font-size: 12px;
+  }
+
+  .btn-primary,
+  .btn-secondary {
+    width: 6.5em;
+    height: 34px;
+    font-size: 12px;
+  }
+
+  .feature-card img {
+    height: 180px;
+  }
+
+  .category-card img {
+    height: 160px;
+  }
+
+  .fifth h3 {
+    font-size: 18px;
+  }
+
+  .free i, .self i, .warranty i {
+    font-size: 22px;
+    padding: 12px;
+  }
+}
+
+@keyframes fadeUp {
+  from {
+    opacity: 0;
+    transform: translateY(30px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+@keyframes cardPop {
+  from {
+    opacity: 0;
+    transform: translateY(40px) scale(0.97);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0) scale(1);
+  }
+}
+@keyframes pulse {
+  0% { transform: scale(1); }
+  50% { transform: scale(1.15); }
+  100% { transform: scale(1); }
+}
+@keyframes shine {
+  from { background-position: -200% center; }
+  to { background-position: 200% center; }
+}
